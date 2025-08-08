@@ -33,6 +33,7 @@ This project models and solves a **Multi-Factory Network Scheduling Problem** in
 ## 🥜 Technologies used
 - Python 3.13 > PuLP library
 - Visual Studio Code
+- ChatGPT & Perplexity Pro
 
 ---
 
